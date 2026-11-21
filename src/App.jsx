@@ -5,6 +5,8 @@ import Experience from "@/Sections/Experience";
 import Hero from "@/Sections/Hero.jsx";
 import Projects from "@/Sections/Projects";
 import Testimonials from "@/Sections/Testimonials";
+import Footer from "./Layout/Footer";
+
 
 function App() {
   return (
@@ -17,8 +19,9 @@ function App() {
         <Experience />
         <Testimonials />
         <Contact />
-        
       </main>
+      <Footer />
+
     </div>
   );
 }

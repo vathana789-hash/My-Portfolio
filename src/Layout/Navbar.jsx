@@ -68,7 +68,7 @@ function Navbar() {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (<div className="md:hidden glass-strong animate-fade-in">
-        <div className="container flex mx-auto py-6 px-6 flex-col gap-3">
+        <div className="container flex mx-auto py-6 px-6 flex-col items-center gap-3">
           {navlink.map((link, index) => (
             <a
               className="text-lg text-muted-foreground hover:text-foreground py-2"
@@ -79,7 +79,9 @@ function Navbar() {
               {link.label}
             </a>
           ))}
-          <Button onClick={() => setMobileMenuOpen(false)}>
+          <Button 
+            className="w-full flex justify-center items-center"
+            onClick={() => setMobileMenuOpen(false)}>
             Contact Me
           </Button>
         </div>
